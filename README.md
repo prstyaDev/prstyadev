@@ -1,48 +1,48 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=hey+there%2C+i'm+nanang+(prstyaDev);coding+for+fun+since+2018;small+steps.+big+progress.;still+learning%2C+still+building." alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,100:8b5cf6&height=160&section=header&text=prstyaDev&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" />
 
-just a curious dev messing around with code since 2018.<br/>
-i like building things from scratch, breaking stuff along the way, and figuring out how things work under the hood.
-
----
-
-### 🧰 stuff i usually play with
-
-<img src="https://skillicons.dev/icons?i=ts,py,go,kotlin,nextjs,fastapi,nodejs,tailwind,postgres,redis,supabase,pytorch,docker,kubernetes,terraform,linux,aws,gcp,prometheus,grafana&perline=10" alt="Tech Stack" />
+<img src="https://media.tenor.com/E9omRGF7x0AAAAAC/hitori-gotou-bocchi-rock.gif" width="230" alt="bocchi" />
 
 <br/><br/>
 
-![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white)
-![vLLM](https://img.shields.io/badge/vLLM-2563EB?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7C3AED?style=flat-square)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![Weights & Biases](https://img.shields.io/badge/W%26B-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black)
-
-</div>
-
----
-
-### ⚡ side quests
-- **wibufy** — built my own programming language + VS Code LSP just to see how compilers work, plus a streaming app experiment
-- **meganekko** — custom android networking client (`SSH`, `WebSocket`, `TLS`, `V2Ray/Clash`)
-- **ai & infra** — tinkering with self-hosted LLMs, RAG pipelines, linux servers, and observability
-- **boredom cure** — solving random algorithm puzzles on [LeetCode](https://leetcode.com/zH1gYIkv15)
-
----
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/prstyadev.id-111827?style=flat-square&logo=vercel&logoColor=white)](https://prstyadev.id)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/zH1gYIkv15)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nanang-prasetyo)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:prstyadev@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=F472B6&center=true&vCenter=true&width=460&lines=coding+for+fun+since+2018;powered+by+anime%2C+caffeine+%26+curiosity;just+vibing+%26+breaking+my+own+code;doing+it+all+for+the+plot" alt="Typing SVG" />
 
 <br/>
 
-<sub><i>still learning, still building.</i></sub>
+just an average weeb messing around with code since 2018.<br/>
+writing random stuff, bingeing seasonal anime, and falling down weird tech rabbit holes at 2 AM.<br/>
+no fancy goals—just building things for the plot (and fun) ✨
+
+<br/>
+
+![Status](https://img.shields.io/badge/status-probably_watching_anime-F472B6?style=flat-square)
+![Fuel](https://img.shields.io/badge/fuel-caffeine_%26_copium-8B5CF6?style=flat-square)
+![Vibe](https://img.shields.io/badge/vibe-works_on_my_machine-38BDF8?style=flat-square)
+
+---
+
+### 🧸 toys in my sandbox
+<sub><i>mostly <b>TypeScript</b>, plus a few other favorites</i></sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=ts,nextjs,kotlin,py,go,docker,kubernetes,linux" alt="Tech Stack" />
+
+<br/><br/>
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white)
+![vLLM](https://img.shields.io/badge/vLLM-2563EB?style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+
+---
+
+[![Web](https://img.shields.io/badge/prstyadev.id-111827?style=flat-square&logo=vercel&logoColor=white)](https://prstyadev.id)
+[![Email](https://img.shields.io/badge/Email-F472B6?style=flat-square&logo=gmail&logoColor=white)](mailto:prstyadev@gmail.com)
+
+<br/>
+
+<sub><i>may your code compile on the first try (it won't). よろしく〜 (￣▽￣)ノ</i></sub>
 
 </div>
